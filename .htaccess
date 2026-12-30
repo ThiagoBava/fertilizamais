@@ -1,0 +1,9 @@
+# Só a pasta public/ deve ser servida. Aqui ficam bloqueados os arquivos da raiz.
+Options -Indexes
+<FilesMatch "(^\.|\.(db|sql|md|json|lock|xml|dist)$)">
+    Require all denied
+</FilesMatch>
+
+# Pastas da raiz que não têm .htaccess próprio.
+RedirectMatch 404 "/\.git(hub)?(/|$)"
+RedirectMatch 404 "(?<!/assets)/vendor(/|$)"
