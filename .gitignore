@@ -1,0 +1,11 @@
+/vendor/
+/data/*
+!/data/.htaccess
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.phpunit.cache/
+.phpunit.result.cache
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+body { background: #f8f9fa; }
+.cartao-acesso { max-width: 400px; }
+.formulario-curto { max-width: 400px; }
+#banner img { height: auto; max-height: 420px; object-fit: cover; }
+.card-img-top { height: auto; }
+.grafico { position: relative; height: 200px; }
+.dados dt { font-weight: 600; font-size: .85rem; color: #6c757d; }
+.tabela-laudo input { min-width: 90px; }
+fieldset.card legend { float: left; margin-bottom: .5rem; }
+
+@media print {
+    body { background: #fff; }
+    .card, tr { break-inside: avoid; }
+}
